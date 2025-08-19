@@ -2,6 +2,7 @@
 
 This project demonstrates the **end-to-end Data Engineering pipeline** using **Databricks** with the **Medallion Architecture (Bronze → Silver → Gold)**.
 The pipeline ingests raw vehicle sales data, performs cleaning and standardization, and finally creates a **star schema model** (dimension and fact tables) in Delta Lake for analytics and reporting.
+#data engineering project
 
 ---
 
